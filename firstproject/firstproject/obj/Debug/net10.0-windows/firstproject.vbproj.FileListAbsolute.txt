@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\bin\Debug\net10.0-windows\firstproject.exe
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\bin\Debug\net10.0-windows\firstproject.deps.json
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\bin\Debug\net10.0-windows\firstproject.runtimeconfig.json
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\bin\Debug\net10.0-windows\firstproject.dll
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\bin\Debug\net10.0-windows\firstproject.pdb
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.Form1.resources
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.vbproj.GenerateResource.cache
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.AssemblyInfo.vb
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.vbproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.dll
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\refint\firstproject.dll
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.pdb
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\firstproject.genruntimeconfig.cache
+C:\Users\HP\Desktop\Study\vbnetprject\firstproject\firstproject\obj\Debug\net10.0-windows\ref\firstproject.dll
